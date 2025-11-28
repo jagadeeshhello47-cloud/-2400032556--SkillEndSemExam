@@ -1,15 +1,8 @@
 import React, { useState } from "react";
 
-// Single-file React component for a responsive student dashboard
-// - Uses Tailwind CSS utility classes for styling
-// - Sidebar (collapsible on small screens), Topbar, and Main content area
-// - Cards for quick stats, notifications, courses, and recent activities
-// - Default export is the Dashboard component
-
 export default function Dashboard() {
   const [sidebarOpen, setSidebarOpen] = useState(false);
 
-  // Sample data (replace with real API data in a real app)
   const stats = [
     { id: 1, title: "Current GPA", value: "8.6/10" },
     { id: 2, title: "Credits Earned", value: "62" },
@@ -206,3 +199,4 @@ export default function Dashboard() {
     </div>
   );
 }
+
